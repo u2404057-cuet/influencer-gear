@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+.open-poppins{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+  }
+.banner-img{
+    background-image: url("./images/Circle\ design.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    color: rgb(251, 130, 0);
+}
+.card-shadow{
+    box-shadow: 0 0 10px rgb(188, 188, 188);
+}
